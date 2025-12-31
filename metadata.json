@@ -1,0 +1,8 @@
+{
+  "name": "Accordia CRM",
+  "description": "A high-end, UK-compliant CRM system designed for accounting practices, featuring Companies House integration, automated workload distribution, and comprehensive document management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
